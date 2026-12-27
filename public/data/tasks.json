@@ -1,0 +1,12 @@
+[
+  { "id": 1, "title": "Finish CW setup", "description": "Create project and push to GitHub", "priority": "high", "status": "done", "dueDate": "2026-12-27", "category": "Study" },
+  { "id": 2, "title": "Read React Router docs", "description": "Learn routes, Link and dynamic routes", "priority": "medium", "status": "in-progress", "dueDate": "2027-01-01", "category": "Study" },
+  { "id": 3, "title": "Buy groceries", "description": "Rice, eggs, vegetables and milk", "priority": "medium", "status": "todo", "dueDate": "2026-12-30", "category": "Personal" },
+  { "id": 4, "title": "Pay electricity bill", "description": "Pay before the due date", "priority": "high", "status": "todo", "dueDate": "2026-12-29", "category": "Personal" },
+  { "id": 5, "title": "Prepare Zustand store", "description": "Create global state for tasks and login", "priority": "high", "status": "todo", "dueDate": "2027-01-02", "category": "Study" },
+  { "id": 6, "title": "Write README reflection", "description": "Draft 250 to 400 words about the project", "priority": "low", "status": "todo", "dueDate": "2027-01-05", "category": "Study" },
+  { "id": 7, "title": "Call family", "description": "Weekly catch-up call", "priority": "low", "status": "todo", "dueDate": "2026-12-31", "category": "Personal" },
+  { "id": 8, "title": "Take evidence screenshots", "description": "Capture pages for the evidence PDF", "priority": "medium", "status": "todo", "dueDate": "2027-01-04", "category": "Study" },
+  { "id": 9, "title": "Team meeting prep", "description": "Prepare slides for Monday meeting", "priority": "high", "status": "in-progress", "dueDate": "2027-01-03", "category": "Work" },
+  { "id": 10, "title": "Renew gym membership", "description": "Check monthly plan options", "priority": "low", "status": "done", "dueDate": "2026-12-28", "category": "Personal" }
+]
