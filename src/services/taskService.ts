@@ -2,7 +2,6 @@ import type { Task } from '../types/task';
 
 const DATA_URL = '/data/tasks.json';
 
-// Real server එකක් වගේ හැඟීමක් ගන්න, තත්පර 0.5ක් රැඳෙනවා
 const delay = (ms = 500) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export async function fetchTasks(): Promise<Task[]> {
