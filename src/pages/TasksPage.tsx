@@ -7,10 +7,17 @@ export default function TasksPage() {
   const isLoading = useTaskStore((state) => state.isLoading);
   const error = useTaskStore((state) => state.error);
   const loadTasks = useTaskStore((state) => state.loadTasks);
+  const deleteTask = useTaskStore((state) => state.deleteTask);
 
   useEffect(() => {
     loadTasks();
   }, [loadTasks]);
+
+  const handleDelete = (id: number) => {
+    if (window.confirm('Are you sure you want to delete this task?')) {
+      deleteTask(id);
+    }
+  };
 
   if (isLoading) {
     return <p role="status">Loading tasks...</p>;
@@ -29,7 +36,7 @@ export default function TasksPage() {
       <h1>My Tasks</h1>
       <div className="task-grid">
         {tasks.map((task) => (
-          <TaskCard key={task.id} task={task} />
+          <TaskCard key={task.id} task={task} onDelete={handleDelete} />
         ))}
       </div>
     </section>
