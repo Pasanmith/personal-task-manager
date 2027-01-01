@@ -9,6 +9,7 @@ interface TaskState {
   isLoggedIn: boolean;
   loadTasks: () => Promise<void>;
   addTask: (task: Task) => void;
+  updateTask: (task: Task) => void;
   deleteTask: (id: number) => void;
   login: () => void;
   logout: () => void;
@@ -32,8 +33,15 @@ export const useTaskStore = create<TaskState>((set) => ({
   },
 
   addTask: (task) => set((state) => ({ tasks: [...state.tasks, task] })),
+
+  updateTask: (updatedTask) =>
+    set((state) => ({
+      tasks: state.tasks.map((t) => (t.id === updatedTask.id ? updatedTask : t)),
+    })),
+
   deleteTask: (id) =>
     set((state) => ({ tasks: state.tasks.filter((t) => t.id !== id) })),
+
   login: () => set({ isLoggedIn: true }),
   logout: () => set({ isLoggedIn: false }),
 }));
